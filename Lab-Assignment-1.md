@@ -2,7 +2,8 @@
  ASE Lab Assignment 1:-
 
 1) UML Class Diagram for a Chat Application:-
-   The "ASE_Lab Assignments" repository contains two directories: Source and Documentation. The class diagram for chat application can be found in the Documentation folder.
+
+![](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Documentation/ChatApplication.PNG)
 
 2) A board is created with 8 issues and 3 milestones. Each issue is assigned to a milestone. The analytics graph of every milestone can be found in "aselab1.docx" file in Documentation folder. 
 
