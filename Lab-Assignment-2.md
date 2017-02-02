@@ -1,6 +1,9 @@
-# Lab Assignment 2:-
-
-In this lab assignment, I created four wireframes – LoginWireframe, RegisterWireframe, HomeWireframe and MapsWireframe. This web application has four html pages – Login page, Registration page, Home page and Maps page. The Login page takes the username and password details of the user. By clicking the ‘Login’ button, the user is redirected to the Home page. If the user doesn’t have an account, he/she can register by clicking the ‘Register’ button. In the Register page, basic information of the user is collected. When the user provides all the required details, he/she is redirected to the Home page. The Home page has a “Maps with weather” button which opens the Maps page. In this page, the user can enter two different city names to find the distance between them in Google Maps. Also, the details of the weather in these two cities are displayed. There is also a ‘Back to Home’ button which opens the Home page. After using the application, the user can sign out from the Home page.
+# Lab Assignment 2
+***
+* In this lab assignment, I created four wireframes – LoginWireframe, RegisterWireframe, HomeWireframe and MapsWireframe. This web application has four html pages – Login page, Registration page, Home page and Maps page. 
+* The Login page takes the username and password details of the user. By clicking the ‘Login’ button, the user is redirected to the Home page. If the user doesn’t have an account, he/she can register by clicking the ‘Register’ button. 
+In the Register page, basic information of the user is collected. When the user provides all the required details, he/she is redirected to the Home page. 
+* The Home page has a “Maps with weather” button which opens the Maps page. In this page, the user can enter two different city names to find the distance between them in Google Maps. Also, the details of the weather in these two cities are displayed. There is also a ‘Back to Home’ button which opens the Home page. After using the application, the user can sign out from the Home page.
 
 Wireframes:-
 1. Login Page Wireframe
