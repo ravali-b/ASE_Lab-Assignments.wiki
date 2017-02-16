@@ -39,3 +39,8 @@ If the user selects "want to take a picture?" option, the application opens the 
 ![camera](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab4/Documentation/Android6.png)
 
 ![camera](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab4/Documentation/Android8.png )
+
+## Bonus Points:
+I deployed the "Basic App" application on smart watch emulator (Android wear square API)
+
+![watch](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab4/Documentation/smartWatch.jpeg)
