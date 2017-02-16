@@ -1,7 +1,7 @@
 # Lab Assignment 4 
 
 ***
-In this assignment, I created an android application - "Basic App". This application has four main activities - login, register, home and camera. This Android application uses two APIs - Google Speech to Text API; Camera API.
+In this assignment, I created an android application - "Basic App". This application has four main activities - login, register, home and camera. This Android application uses two APIs - Google Speech Recognition API; Camera API.
 ## Basic App: 
 This is the way my application looks in my android device.
 
@@ -26,7 +26,7 @@ Upon successful login, home page opens.
 
 ![home](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab4/Documentation/Android4.png)
 
-## Google speech to text API: 
+## Google Speech Recognition API: 
 When the users speaks something, the application analyzes the speech and displays it in the form of text.
 
 ![speak](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab4/Documentation/Android5.png)
