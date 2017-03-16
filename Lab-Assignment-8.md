@@ -32,7 +32,7 @@ The corresponding screenshots of my application in android device are shown belo
 
 ![home](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab8/Documentation/mhome1.png)
 
-![home](https://github.com/ravali-b/ASE_Lab-Assignments/tree/master/Lab8/Documentation/mhome2.png)
+![home](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab8/Documentation/mhome2.png)
 
 ![home](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab8/Documentation/mhome3.png)
 
