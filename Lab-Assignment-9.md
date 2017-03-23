@@ -15,3 +15,13 @@ In the Sentiment Analysis section, the user can either enter text in the upper t
 ![sentiment](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab9/Documentation/senti1.png)
 
 ![sentiment](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab9/Documentation/senti2.png)
+
+Server.js running:
+
+![server](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab9/Documentation/server.PNG)
+
+Client.js running:
+
+![client](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab9/Documentation/client.PNG)
+
+![server](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab9/Documentation/server2.PNG)
