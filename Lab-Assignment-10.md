@@ -40,3 +40,9 @@ The deleted account will no longer be displayed on the screen.
 ![delete2](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab10/Documentation/delete2.PNG)
 
 ![deletedb](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab10/Documentation/deletedb.PNG)
+
+I also deployed my application on Amazon Web Services.
+
+![aws](https://github.com/ravali-b/ASE_Lab-Assignments/blob/master/Lab10/Documentation/aws.PNG)
+
+The AWS URL for my application is - [AWS URL]( http://sample-env.h4mckf9npf.us-west-2.elasticbeanstalk.com/)
